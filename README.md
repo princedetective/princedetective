@@ -13,6 +13,6 @@ i suck at coding fr, nothing to see here 🐰
 ㅤ
 
 <div align="center">
- ㅤ<a href="https://detectiveprince.atabook.org/"><img src="https://file.garden/aaJe8HRWsEcDcQNF/akechi-themed/3.0/atabook" height="300"></a>‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ <img src="https://file.garden/aaJe8HRWsEcDcQNF/akechi-themed/3.0/workinprogress" height="300"> </p>
+ ㅤ<a href="https://detectiveprince.atabook.org/"><img src="https://file.garden/aaJe8HRWsEcDcQNF/akechi-themed/3.0/atabook" height="250"></a>‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ <img src="https://file.garden/aaJe8HRWsEcDcQNF/akechi-themed/3.0/workinprogress" height="250"> </p>
   </div>
  <p align="center"> <img src="https://file.garden/aaJe8HRWsEcDcQNF/akechi-themed/3.0/D" height="150"> </p>
